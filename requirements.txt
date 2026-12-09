@@ -1,0 +1,35 @@
+# AI Meeting Assistant (Python 3.10 - 3.12 recommended)
+# System tools, not installable from this file: ffmpeg, and Deno (for YouTube downloads)
+
+# UI
+streamlit>=1.40
+
+# Audio input
+yt-dlp[default]
+pydub
+
+# Local transcription and Hindi-to-English translation
+openai-whisper>=20250625
+torch
+
+# LangChain (LCEL) + Mistral API
+langchain-core>=1.0
+langchain-groq
+langchain-text-splitters>=1.0
+langchain-community
+
+# RAG: vector store and embeddings
+langchain-chroma>=1.0
+chromadb>=1.0
+langchain-huggingface>=1.0
+sentence-transformers>=3.0
+
+# PDF export (TXT export needs no package)
+fpdf2>=2.8
+uharfbuzz  # correct Hindi (Devanagari) text shaping in PDFs
+
+# Configuration
+python-dotenv>=1.0
+
+# PDF Summary Generation
+reportlab
